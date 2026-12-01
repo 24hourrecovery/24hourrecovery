@@ -217,7 +217,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1782,2454,2473,2725,3009,3028,3280],id:1744,language:"English",location:"Lexington Park, Maryland",program:"4-Point Recovery",schedule:{day:5,time:"01:00Z"},type:"Hybrid"},
   {audience:["Adults"],dataSource:"na",duration:120,facilitator:[801,1890,2607,2797,2805,3162,3352,3360],id:1748,language:"English",location:"Cumming, Georgia",program:"4-Point Recovery",schedule:{day:6,time:"14:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2190],id:1768,language:"English",location:"Cincinnati, Ohio",program:"4-Point Recovery",schedule:{day:4,time:"00:00Z"},type:"Online"},
-  {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2299,2321,2343,2854,2876,2898],id:1848,language:"English",location:"Leawood, Kansas",program:"4-Point Recovery",schedule:{day:4,time:"01:00Z"},type:"Online"},
+  {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2299,2321,2343,2854,2876,2898],id:1848,language:"English",location:"Leawood, Kansas",program:"4-Point Recovery",schedule:{day:4,time:"01:00Z"},type:"Hybrid"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[895,2404,2959],id:1867,language:"English",location:"Sebastopol, California",program:"4-Point Recovery",schedule:{day:6,time:"18:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2336,2891],id:1868,language:"English",location:"Burlington, Vermont",program:"4-Point Recovery",schedule:{day:0,time:"22:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[82,2308,2408,2518,2657,2674,2863,2963,3073,3212,3229],id:1947,language:"English",location:"Belmont, Massachusetts",program:"4-Point Recovery",schedule:{day:4,time:"00:00Z"},type:"Online"},
@@ -593,7 +593,7 @@ const meetings = [
   {audience:["Adult Family Members and Friends"],dataSource:"na",duration:60,facilitator:[2580,3135],id:9147,language:"English",location:"Carmel Hamlet, New York",program:"Family & Friends",schedule:{day:5,time:"18:00Z",week:[1,3]},type:"Hybrid"},
   {audience:["Adult Family Members and Friends"],dataSource:"na",duration:90,facilitator:[2487,2800,3042,3355],id:9149,language:"English",location:"Grand Junction, Colorado",program:"Family & Friends",schedule:{day:2,time:"19:00Z"},type:"Hybrid"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[895,2376,2535,2760,2931,3090,3315],id:915,language:"English",location:"Alameda, California",program:"4-Point Recovery",schedule:{day:4,time:"03:00Z"},type:"Online"},
-  {audience:["Adults"],canceled:"2026-12-02T01:30:00Z",dataSource:"na",duration:90,facilitator:[1960],id:9151,language:"English",location:"Mohegan Lake, New York",program:"4-Point Recovery",schedule:{day:3,time:"01:30Z"},type:"Online"},
+  {audience:["Adults"],canceled:"2026-12-02T01:30:00Z",dataSource:"na",duration:90,facilitator:[2664,3219],id:9151,language:"English",location:"Mohegan Lake, New York",program:"4-Point Recovery",schedule:{day:2,time:"01:30Z"},type:"Online"},
   {audience:["Adults"],canceled:"2026-12-03T23:00:00Z",dataSource:"na",duration:90,facilitator:[1788],id:9155,language:"English",location:"Middle River, Maryland",program:"4-Point Recovery",schedule:{day:4,time:"23:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2477,3032],id:9166,language:"English",location:"Westminster, California",program:"4-Point Recovery",schedule:{day:2,time:"03:00Z"},type:"Online"},
   {audience:["Military","Veterans &amp; First Responders Only"],dataSource:"na",duration:90,facilitator:[861,2190,2369,2771,2924,3326],id:9191,language:"English",location:"",program:"4-Point Recovery",schedule:{day:3,time:"02:00Z"},type:"Online"},
@@ -623,7 +623,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1410,2549,3104],id:9360,language:"English",location:"San Jose, California",program:"4-Point Recovery",schedule:{day:0,time:"04:45Z"},type:"Online"},
   {audience:["Adult Family Members and Friends"],dataSource:"na",duration:120,facilitator:[1890,2522,2591,2623,3077,3146,3178],id:9361,language:"English",location:"",program:"Family & Friends",schedule:{day:3,time:"03:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2292,2756,2847,3311],id:9362,language:"English",location:"Woburn, Massachusetts",program:"4-Point Recovery",schedule:{day:2,time:"01:45Z"},type:"Online"},
-  {audience:["Adults"],canceled:"2026-12-08T15:00:00Z",dataSource:"na",duration:60,facilitator:[2429,2530,2627,2984,3085,3182],id:9365,language:"English",location:"Freehold, New Jersey",program:"4-Point Recovery",schedule:{day:2,time:"15:00Z"},type:"Online"},
+  {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2429,2530,2627,2984,3085,3182],id:9365,language:"English",location:"Freehold, New Jersey",program:"4-Point Recovery",schedule:{day:2,time:"15:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2776,3331],id:9369,language:"English",location:"Sunnyvale, California",program:"4-Point Recovery",schedule:{day:1,time:"04:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2664,3219],id:9372,language:"English",location:"Mohegan Lake, New York",program:"4-Point Recovery",schedule:{day:5,time:"01:00Z",week:[3]},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2366,2921],id:9377,language:"English",location:"Cumberland, Maryland",program:"4-Point Recovery",schedule:{day:2,time:"22:00Z"},type:"Online"},
@@ -710,7 +710,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[768],id:9716,language:"English",location:"Kansas City, Missouri",program:"4-Point Recovery",schedule:{day:0,time:"03:00Z"},type:"Online"},
   {audience:["Men"],dataSource:"na",duration:60,facilitator:[2330,2885],id:9719,language:"English",location:"Indian Springs Village, Alabama",program:"4-Point Recovery",schedule:{day:3,time:"02:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2507,3062],id:9723,language:"English",location:"Mantua Township, New Jersey",program:"4-Point Recovery",schedule:{day:2,time:"22:00Z",week:[3]},type:"Online"},
-  {audience:["Adults"],dataSource:"na",duration:null,facilitator:[2659,3214],id:9726,language:"English",location:"Arlington Heights, Illinois",program:"4-Point Recovery",schedule:{day:2,time:"00:00Z",week:[2,4]},type:"Online"},
+  {audience:["Adults"],dataSource:"na",duration:null,facilitator:[2659,3214],id:9726,language:"English",location:"Elgin, Illinois",program:"4-Point Recovery",schedule:{day:2,time:"00:00Z",week:[2,4]},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:120,facilitator:[2527,2590,3082,3145],id:98,language:"English",location:"Boston, Massachusetts",program:"4-Point Recovery",schedule:{day:2,time:"00:00Z"},type:"Hybrid"},
   {audience:["Adults Welcome","Family & Friends Only"],dataSource:"uk",duration:90,facilitator:[2079,2094],id:1022,language:"English",location:"Chester, GB",program:"Family & Friends",schedule:{day:1,time:"17:00Z"},type:"Online"},
   {audience:["Adults Welcome","National Online Meeting"],dataSource:"uk",duration:null,facilitator:[902],id:1055,language:"English",location:"Glasgow, GB",program:"SMART Recovery",schedule:{day:3,time:"13:00Z"},type:"Online"},
@@ -994,7 +994,6 @@ const facilitators = {
   1943:["Rosie"],
   1944:["Suzanne","New South Wales"],
   1954:["Dennis McMahon","Global"],
-  1960:["Michael","New York"],
   1967:["Odyssey House CES","Regional"],
   1971:["Zak G."],
   1986:["Mark Powell"],
@@ -2190,4 +2189,4 @@ const facilitators = {
   3374:["Zel R","New Jersey"],
   3375:["Zoel Lopez","Kansas"]
 };
-const cachedAt = "2026-12-01T20:31:13Z";
+const cachedAt = "2026-12-01T23:17:01Z";
