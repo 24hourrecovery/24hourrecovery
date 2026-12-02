@@ -146,7 +146,6 @@ const meetings = [
   {audience:["Family &amp; Friends Only"],dataSource:"ca",duration:60,facilitator:[2379,2403,2501,2632,2806,2934,2958,3056,3187,3361],id:5147,language:"English",location:"Vancouver, British Columbia",program:"Family & Friends",schedule:{day:2,time:"01:00Z"},type:"Online"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:90,facilitator:[2562,2762,3117,3317],id:5276,language:"English",location:"Victoria, British Columbia",program:"4-Point Recovery",schedule:{day:3,time:"19:00Z"},type:"Online"},
   {audience:["Family &amp; Friends Only"],dataSource:"ca",duration:90,facilitator:[1657,1699,1733,1736,1737,1742,1747,1748],id:5388,language:"English",location:"Ottawa, Ontario",program:"Family & Friends",schedule:{day:5,time:"00:00Z"},type:"Online"},
-  {audience:["Adults Welcome"],dataSource:"ca",duration:60,facilitator:[2577,3132],id:5532,language:"English",location:"Kelowna, British Columbia",program:"4-Point Recovery",schedule:{day:2,time:"23:00Z"},type:"Online"},
   {audience:["Adults Welcome"],canceled:"2026-12-03T17:00:00Z",dataSource:"ca",duration:60,facilitator:[3384],id:5710,language:"English",location:"Ottawa, Ontario",program:"4-Point Recovery",schedule:{day:4,time:"17:00Z"},type:"Online"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:60,facilitator:[181],id:5955,language:"English",location:"Ottawa, Ontario",program:"4-Point Recovery",schedule:{day:5,time:"17:10Z"},type:"Online"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:90,facilitator:[370],id:6215,language:"Spanish",location:"Toronto, Ontario",program:"4-Point Recovery",schedule:{day:6,time:"16:00Z"},type:"Online"},
@@ -574,7 +573,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2395,2950],id:9024,language:"English",location:"Libertyville, Illinois",program:"4-Point Recovery",schedule:{day:3,time:"00:00Z"},type:"Hybrid"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2738,3293],id:9034,language:"English",location:"Wisconsin Rapids, Wisconsin",program:"4-Point Recovery",schedule:{day:0,time:"19:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2305,2860],id:9051,language:"Spanish",location:"Brownsville, Texas",program:"4-Point Recovery",schedule:{day:5,time:"16:00Z"},type:"Online"},
-  {audience:["Adults"],canceled:"2026-12-02T22:00:00Z",dataSource:"na",duration:60,facilitator:[2315,2448,2619,2870,3003,3174],id:9052,language:"English",location:"Owosso, Michigan",program:"4-Point Recovery",schedule:{day:3,time:"22:00Z"},type:"Online"},
+  {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2315,2448,2619,2870,3003,3174],id:9052,language:"English",location:"Owosso, Michigan",program:"4-Point Recovery",schedule:{day:3,time:"22:00Z"},type:"Hybrid"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2717,3272],id:9055,language:"English",location:"Akron, Ohio",program:"4-Point Recovery",schedule:{day:0,time:"19:30Z"},type:"Hybrid"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2285,2840],id:9068,language:"English",location:"Mammoth Lakes, California",program:"4-Point Recovery",schedule:{day:5,time:"21:00Z"},type:"Hybrid"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2350,2905],id:9072,language:"English",location:"Bowling Green, Kentucky",program:"4-Point Recovery",schedule:{day:0,time:"16:00Z"},type:"Hybrid"},
@@ -1376,7 +1375,6 @@ const facilitators = {
   2573:["Kandace Weiskel","Massachusetts"],
   2574:["Karen Bernetti","Connecticut"],
   2575:["Karen DeLong","Ohio"],
-  2577:["Kate Carr","British Columbia"],
   2578:["Kate Fairchild","New York"],
   2579:["Kathy","North Carolina"],
   2580:["Kathy Reynolds","New York"],
@@ -1921,7 +1919,6 @@ const facilitators = {
   3128:["Kandace Weiskel","Massachusetts"],
   3129:["Karen Bernetti","Connecticut"],
   3130:["Karen DeLong","Ohio"],
-  3132:["Kate Carr","British Columbia"],
   3133:["Kate Fairchild","New York"],
   3134:["Kathy","North Carolina"],
   3135:["Kathy Reynolds","New York"],
@@ -2171,4 +2168,4 @@ const facilitators = {
   3385:["Pascale Hough","Ontario"],
   3386:["Eva"]
 };
-const cachedAt = "2026-12-02T20:17:01Z";
+const cachedAt = "2026-12-02T23:17:01Z";
