@@ -129,7 +129,7 @@ const meetings = [
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2261],id:1862,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"07:30Z"},type:"Online"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2260],id:1863,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"00:00Z"},type:"Online"},
   {audience:["Women only"],dataSource:"au",duration:90,facilitator:[3382],id:1865,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"00:30Z"},type:"Online"},
-  {audience:["Women only"],canceled:"2026-12-03T02:30:00Z",dataSource:"au",duration:null,facilitator:[3382],id:1866,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"02:30Z"},type:"Online"},
+  {audience:["Women only"],canceled:"2026-12-03T02:30:00Z",dataSource:"au",duration:null,facilitator:[3382],id:1866,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"22:30Z"},type:"Online"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:90,facilitator:[2419,2791,2974,3346],id:1018,language:"English",location:"Edmonton, Alberta",program:"4-Point Recovery",schedule:{day:2,time:"01:30Z"},type:"Online"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:90,facilitator:[79,81,82,1850,3383,3385],id:1151,language:"English",location:"Ottawa, Ontario",program:"4-Point Recovery",schedule:{day:4,time:"17:00Z"},type:"Online"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:60,facilitator:[2193],id:2400,language:"English",location:"Vancouver, British Columbia",program:"4-Point Recovery",schedule:{day:5,time:"01:00Z",week:[2,4]},type:"Online"},
@@ -2175,4 +2175,4 @@ const facilitators = {
   3398:["Mike Davies"],
   3399:["Joshua","New South Wales"]
 };
-const cachedAt = "2026-12-03T05:17:01Z";
+const cachedAt = "2026-12-03T08:17:02Z";
