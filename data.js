@@ -123,7 +123,7 @@ const meetings = [
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2223],id:1851,language:"English",location:"National",program:"Standard",schedule:{day:6,time:"21:00Z"},type:"Online"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2185],id:1855,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"21:00Z"},type:"Online"},
   {audience:["Alcohol Focus","All Welcome"],dataSource:"au",duration:90,facilitator:[1992],id:1857,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"05:00Z"},type:"Online"},
-  {audience:["All Welcome"],canceled:"2026-12-04T09:30:00Z",dataSource:"au",duration:90,facilitator:[2223],id:1860,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"09:30Z"},type:"Online"},
+  {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2223],id:1860,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"09:30Z"},type:"Online"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2261],id:1862,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"07:30Z"},type:"Online"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2260],id:1863,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"00:00Z"},type:"Online"},
   {audience:["Women only"],dataSource:"au",duration:90,facilitator:[3382],id:1865,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"00:30Z"},type:"Online"},
@@ -1635,4 +1635,4 @@ const facilitators = {
   3433:["Megan Hoary"],
   3434:["Roger S"]
 };
-const cachedAt = "2026-12-04T08:17:01Z";
+const cachedAt = "2026-12-04T11:17:02Z";
