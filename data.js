@@ -388,7 +388,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[430,2036],id:6844,language:"English",location:"Roanoke, Virginia",program:"4-Point Recovery",schedule:{day:2,time:"21:00Z"},type:"Hybrid"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[353,620,2099],id:6864,language:"English",location:"Alexandria, Virginia",program:"4-Point Recovery",schedule:{day:3,time:"23:30Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[432],id:6866,language:"English",location:"Richmond, Virginia",program:"4-Point Recovery",schedule:{day:5,time:"17:00Z"},type:"Hybrid"},
-  {audience:["Military, Veterans & First Responders Only"],canceled:"2026-12-06T13:00:00Z",dataSource:"na",duration:60,facilitator:[434,1269,2190,2192],id:6868,language:"English",location:"College Park, Maryland",program:"4-Point Recovery",schedule:{day:0,time:"13:00Z"},type:"Online"},
+  {audience:["Military, Veterans & First Responders Only"],dataSource:"na",duration:60,facilitator:[434,1269,2190,2192],id:6868,language:"English",location:"",program:"4-Point Recovery",schedule:{day:0,time:"13:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[216,435,1810],id:6873,language:"English",location:"Maple Grove, Minnesota",program:"4-Point Recovery",schedule:{day:1,time:"01:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[216,1688],id:6881,language:"English",location:"Clifton, New Jersey",program:"4-Point Recovery",schedule:{day:3,time:"21:30Z"},type:"Online"},
   {audience:["Military, Veterans & First Responders Only","Women"],dataSource:"na",duration:90,facilitator:[1276,1328,1805,2192],id:6882,language:"English",location:"",program:"4-Point Recovery",schedule:{day:4,time:"00:30Z"},type:"Online"},
@@ -477,7 +477,7 @@ const meetings = [
   {audience:["Military, Veterans & First Responders Only"],dataSource:"na",duration:60,facilitator:[971],id:8059,language:"English",location:"Lakewood, Colorado",program:"4-Point Recovery",schedule:{day:3,time:"22:00Z"},type:"Hybrid"},
   {audience:["Adult Family Members and Friends"],dataSource:"na",duration:90,facilitator:[158,2096],id:8070,language:"English",location:"Oakland, California",program:"Family & Friends",schedule:{day:2,time:"03:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[1515,1721,2138],id:8075,language:"English",location:"Phoenix, Arizona",program:"4-Point Recovery",schedule:{day:2,time:"01:30Z"},type:"Online"},
-  {audience:["Adults"],dataSource:"na",duration:60,facilitator:[685],id:8086,language:"English",location:"Massachusetts",program:"4-Point Recovery",schedule:{day:1,time:"16:00Z"},type:"Online"},
+  {audience:["Adults"],canceled:"2026-12-07T16:00:00Z",dataSource:"na",duration:60,facilitator:[685],id:8086,language:"English",location:"Massachusetts",program:"4-Point Recovery",schedule:{day:1,time:"16:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[700],id:8089,language:"English",location:"Rocklin, California",program:"4-Point Recovery",schedule:{day:5,time:"05:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[745,1640],id:8129,language:"English",location:"Naugatuck, Connecticut",program:"4-Point Recovery",schedule:{day:1,time:"13:30Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[721],id:8137,language:"English",location:"Savannah, Tennessee",program:"Successful Life Skills",schedule:{day:6,time:"01:00Z"},type:"Online"},
@@ -1108,7 +1108,7 @@ const facilitators = {
   1252:["Olivier Engoute"],
   1264:["Priscilla Kimari"],
   1265:["Vanessa Carle"],
-  1269:["Nathan","Maryland"],
+  1269:["Nathan"],
   1274:["Corey","Virginia"],
   1276:["Tammy"],
   1285:["Shayan Abdullah"],
@@ -1551,7 +1551,7 @@ const facilitators = {
   2187:["Kimberly Redance"],
   2188:["Lam"],
   2189:["Tori"],
-  2190:["Alan","Maryland"],
+  2190:["Alan"],
   2192:["Support Team"],
   2193:["James","British Columbia"],
   2194:["Tanya"],
@@ -1635,4 +1635,4 @@ const facilitators = {
   3435:["Adam D"],
   3436:["Alex","Illinois"]
 };
-const cachedAt = "2026-12-06T11:17:01Z";
+const cachedAt = "2026-12-06T14:17:02Z";
