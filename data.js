@@ -583,7 +583,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1837],id:9215,language:"Spanish",location:"Birmingham, Alabama",program:"4-Point Recovery",schedule:{day:0,time:"20:00Z",week:[-1]},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2228],id:9216,language:"English",location:"Elko, Nevada",program:"4-Point Recovery",schedule:{day:2,time:"02:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[658],id:9231,language:"English",location:"Palm Desert, California",program:"4-Point Recovery",schedule:{day:6,time:"17:00Z"},type:"Online",verification:"Facilitator-provided"},
-  {audience:["Adults"],canceled:"2026-12-11T15:00:00Z",dataSource:"na",duration:90,facilitator:[1855],id:9254,language:"English",location:"Watterson Park, Kentucky",program:"4-Point Recovery",schedule:{day:5,time:"15:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults"],dataSource:"na",duration:90,facilitator:[1855],id:9254,language:"English",location:"Watterson Park, Kentucky",program:"4-Point Recovery",schedule:{day:5,time:"15:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[1366],id:9256,language:"English",location:"Lancaster, Texas",program:"4-Point Recovery",schedule:{day:3,time:"19:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adult Family Members and Friends"],dataSource:"na",duration:60,facilitator:[556],id:9258,language:"English",location:"Salt Lake City, Utah",program:"Family & Friends",schedule:{day:5,time:"20:30Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[1652],id:9266,language:"English",location:"Dickinson, Texas",program:"4-Point Recovery",schedule:{day:6,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
@@ -724,7 +724,7 @@ const meetings = [
   {audience:["Adults Welcome","Family & Friends Only"],dataSource:"uk",duration:60,facilitator:[2082],id:1400,language:"English",location:"Barnet, London Borough of Barnet, GB",program:"Family & Friends",schedule:{day:2,time:"15:00Z"},type:"Online",verification:"Non-verified"},
   {audience:["Adults Welcome","National Online Meeting"],canceled:"2026-12-16T11:30:00Z",dataSource:"uk",duration:90,facilitator:[2109],id:1437,language:"English",location:"Nationwide",program:"SMART Recovery",schedule:{day:3,time:"11:30Z"},type:"Online",verification:"Verified"},
   {audience:["Adults Welcome","National Online Meeting"],dataSource:"uk",duration:90,facilitator:[2115],id:1440,language:"Português",location:"Nationwide",program:"SMART Recovery",schedule:{day:3,time:"11:00Z"},type:"Online"},
-  {audience:["Adults Welcome","National Online Meeting"],dataSource:"uk",duration:90,facilitator:[2141],id:1444,language:"English",location:"Golspie, GB",program:"SMART Recovery",schedule:{day:1,time:"14:30Z"},type:"Online",verification:"Non-verified"},
+  {audience:["Adults Welcome","National Online Meeting"],canceled:"2026-12-14T14:30:00Z",dataSource:"uk",duration:90,facilitator:[2141],id:1444,language:"English",location:"Golspie, GB",program:"SMART Recovery",schedule:{day:1,time:"14:30Z"},type:"Online",verification:"Non-verified"},
   {audience:["Adults Welcome","National Online Meeting"],dataSource:"uk",duration:60,facilitator:[2146],id:1452,language:"English",location:"Ripley, GB",program:"SMART Recovery",schedule:{day:5,time:"10:00Z"},type:"Online",verification:"Non-verified"},
   {audience:["Adults Welcome","National Online Meeting"],dataSource:"uk",duration:90,facilitator:[1768],id:1506,language:"English",location:"Nationwide",program:"SMART Recovery",schedule:{day:4,time:"08:00Z"},type:"Online",verification:"Verified"},
   {audience:["Women Only"],dataSource:"uk",duration:90,facilitator:[2095],id:1512,language:"English",location:"Women&#039;s Support Centre, 19 High Street, Woking, GU21 6BW, GB",program:"SMART Recovery",schedule:{day:1,time:"11:30Z"},type:"Online",verification:"Verified"},
@@ -1631,4 +1631,4 @@ const facilitators = {
   3448:["Skye Ortiz"],
   3449:["Bret Fiedelman"]
 };
-const cachedAt = "2026-12-11T14:17:01Z";
+const cachedAt = "2026-12-11T17:17:01Z";
