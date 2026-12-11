@@ -54,7 +54,7 @@ const meetings = [
   {audience:["Men only","Porn"],dataSource:"au",duration:90,facilitator:[1771],id:1649,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"07:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Anxiety support"],dataSource:"au",duration:90,facilitator:[1117],id:1651,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1861,2009],id:1661,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"09:30Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Alcohol Focus","All Welcome"],canceled:"2026-12-11T22:00:00Z",dataSource:"au",duration:90,facilitator:[2168],id:1663,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"22:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Alcohol Focus","All Welcome"],dataSource:"au",duration:90,facilitator:[2168],id:1663,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"22:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Drug focus"],dataSource:"au",duration:90,facilitator:[1915],id:1667,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"08:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Anxiety support","Women only"],canceled:"2026-12-15T22:30:00Z",dataSource:"au",duration:90,facilitator:[1877],id:1676,language:"English",location:"National",program:"Standard",schedule:{day:2,time:"22:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Food and eating focus","Women only"],canceled:"2026-12-16T00:30:00Z",dataSource:"au",duration:90,facilitator:[1877],id:1678,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"00:30Z"},type:"Online",verification:"Pathcheck"},
@@ -62,9 +62,7 @@ const meetings = [
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1887],id:1684,language:"English",location:"National",program:"Standard",schedule:{day:6,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1890],id:1685,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1896],id:1692,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"03:00Z"},type:"Online",verification:"Facilitator-provided"},
-  {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1891],id:1695,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"03:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1896],id:1702,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"00:00Z"},type:"Online",verification:"Facilitator-provided"},
-  {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1891],id:1703,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"03:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],canceled:"2026-12-15T02:30:00Z",dataSource:"au",duration:90,facilitator:[1904],id:1704,language:"English",location:"National",program:"Standard",schedule:{day:2,time:"02:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Food and eating focus"],dataSource:"au",duration:90,facilitator:[1904],id:1705,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"05:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1911],id:1710,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"02:00Z"},type:"Online",verification:"Pathcheck"},
@@ -561,7 +559,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1690],id:9051,language:"Spanish",location:"Brownsville, Texas",program:"4-Point Recovery",schedule:{day:5,time:"16:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1984,2220,2248],id:9052,language:"English",location:"Owosso, Michigan",program:"4-Point Recovery",schedule:{day:3,time:"22:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1868],id:9055,language:"English",location:"Akron, Ohio",program:"4-Point Recovery",schedule:{day:0,time:"19:30Z"},type:"Hybrid",verification:"Pathcheck"},
-  {audience:["Adults"],canceled:"2026-12-11T21:00:00Z",dataSource:"na",duration:60,facilitator:[1703],id:9068,language:"English",location:"Mammoth Lakes, California",program:"4-Point Recovery",schedule:{day:5,time:"21:00Z"},type:"Hybrid",verification:"Pathcheck"},
+  {audience:["Adults"],canceled:"2026-12-18T21:00:00Z",dataSource:"na",duration:60,facilitator:[1703],id:9068,language:"English",location:"Mammoth Lakes, California",program:"4-Point Recovery",schedule:{day:5,time:"21:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[751],id:9072,language:"English",location:"Bowling Green, Kentucky",program:"4-Point Recovery",schedule:{day:0,time:"16:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["BIPOC"],dataSource:"na",duration:60,facilitator:[1755,1756,1757,1758,1759,1851,2032,2188,2189],id:9077,language:"English",location:"Philadelphia, Pennsylvania",program:"4-Point Recovery",schedule:{day:3,time:"01:30Z"},type:"Online"},
   {audience:["Adult Family Members and Friends"],dataSource:"na",duration:60,facilitator:[109,110],id:91,language:"English",location:"Easton, Maryland",program:"Family & Friends",schedule:{day:3,time:"21:00Z"},type:"Online"},
@@ -1356,7 +1354,6 @@ const facilitators = {
   1887:["Lorraine Sapet ACA Level 2 Registration: 24407"],
   1888:["Eliza"],
   1890:["Jess","National"],
-  1891:["Summiya"],
   1892:["Mike A"],
   1894:["Tressa J"],
   1896:["Nav"],
@@ -1632,4 +1629,4 @@ const facilitators = {
   3448:["Skye Ortiz"],
   3449:["Bret Fiedelman"]
 };
-const cachedAt = "2026-12-11T20:17:01Z";
+const cachedAt = "2026-12-11T23:17:01Z";
