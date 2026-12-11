@@ -178,6 +178,7 @@ const meetings = [
   {audience:["Adults Welcome","Men"],dataSource:"ca",duration:null,facilitator:[3423],id:9182,language:"English",location:"Toronto, Ontario",program:"4-Point Recovery",schedule:{day:1,time:"01:00Z"},type:"Online"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:null,facilitator:[3424,3425],id:9183,language:"English",location:"Williams Lake, British Columbia",program:"4-Point Recovery",schedule:{day:1,time:"21:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:null,facilitator:[3440],id:9185,language:"English",location:"Mono, Ontario",program:"Family & Friends",schedule:{day:2,time:"00:00Z"},type:"Hybrid",verification:"Pathcheck"},
+  {audience:["Family & Friends Only"],dataSource:"ca",duration:null,facilitator:[2206],id:9186,language:"English",location:"Gatineau, Quebec",program:"Family & Friends",schedule:{day:3,time:"17:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2170,2264],id:1002,language:"English",location:"New York, New York",program:"4-Point Recovery",schedule:{day:4,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[52],id:101,language:"English",location:"Newton, Massachusetts",program:"4-Point Recovery",schedule:{day:3,time:"00:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[53,54,55],id:1016,language:"English",location:"Silver Spring, Maryland",program:"4-Point Recovery",schedule:{day:4,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
@@ -274,7 +275,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[734],id:4496,language:"English",location:"Webster, Texas",program:"4-Point Recovery",schedule:{day:2,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adult Family Members and Friends"],dataSource:"na",duration:120,facilitator:[238,912],id:4498,language:"English",location:"Indianapolis, Indiana",program:"Family & Friends",schedule:{day:3,time:"23:30Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[165,1491],id:4571,language:"English",location:"Madison, Wisconsin",program:"4-Point Recovery",schedule:{day:6,time:"14:30Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Adults"],canceled:"2026-12-11T17:00:00Z",dataSource:"na",duration:60,facilitator:[243],id:4603,language:"English",location:"Gaithersburg, Maryland",program:"4-Point Recovery",schedule:{day:5,time:"17:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults"],dataSource:"na",duration:60,facilitator:[243],id:4603,language:"English",location:"Gaithersburg, Maryland",program:"4-Point Recovery",schedule:{day:5,time:"17:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[180,1477,1813],id:4610,language:"English",location:"Elk Grove, California",program:"4-Point Recovery",schedule:{day:4,time:"03:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[979,1453],id:4623,language:"English",location:"Lawrence, Kansas",program:"4-Point Recovery",schedule:{day:3,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[247,2002],id:4626,language:"English",location:"Washington, District of Columbia",program:"4-Point Recovery",schedule:{day:1,time:"23:30Z"},type:"Online",verification:"Pathcheck"},
@@ -1631,4 +1632,4 @@ const facilitators = {
   3448:["Skye Ortiz"],
   3449:["Bret Fiedelman"]
 };
-const cachedAt = "2026-12-11T17:17:01Z";
+const cachedAt = "2026-12-11T20:17:01Z";
