@@ -493,7 +493,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[605,875,1528],id:8354,language:"English",location:"",program:"4-Point Recovery",schedule:{day:3,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[141,142],id:8363,language:"English",location:"Ferndale, Michigan",program:"4-Point Recovery",schedule:{day:6,time:"15:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adult Family Members and Friends"],dataSource:"na",duration:60,facilitator:[1878],id:8369,language:"English",location:"Flushing, Michigan",program:"Family & Friends",schedule:{day:5,time:"22:30Z"},type:"Hybrid"},
-  {audience:["Adults"],dataSource:"na",duration:90,facilitator:[145,1883],id:8386,language:"English",location:"Raritan, New Jersey",program:"4-Point Recovery",schedule:{day:6,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults"],dataSource:"na",duration:90,facilitator:[145,1883],id:8386,language:"English",location:"Raritan, New Jersey",program:"4-Point Recovery",schedule:{day:6,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1659],id:8400,language:"Spanish",location:"Fort Lauderdale, Florida",program:"Family & Friends",schedule:{day:4,time:"23:00Z"},type:"Online"},
   {audience:["Adults"],canceled:"2026-12-13T04:00:00Z",dataSource:"na",duration:60,facilitator:[1421],id:8401,language:"English",location:"San Francisco, California",program:"4-Point Recovery",schedule:{day:0,time:"04:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1860],id:8403,language:"English",location:"Lapeer, Michigan",program:"4-Point Recovery",schedule:{day:4,time:"22:30Z"},type:"Hybrid",verification:"Pathcheck"},
@@ -1629,4 +1629,4 @@ const facilitators = {
   3448:["Skye Ortiz"],
   3449:["Bret Fiedelman"]
 };
-const cachedAt = "2026-12-12T11:17:01Z";
+const cachedAt = "2026-12-12T14:17:01Z";
