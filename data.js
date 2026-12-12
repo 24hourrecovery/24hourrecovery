@@ -252,7 +252,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[192],id:3920,language:"English",location:"Austin, Texas",program:"4-Point Recovery",schedule:{day:5,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adult Family Members and Friends"],dataSource:"na",duration:90,facilitator:[195,2159],id:3983,language:"English",location:"Cumming, Georgia",program:"Family & Friends",schedule:{day:2,time:"00:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[197,198,199,200],id:4026,language:"English",location:"Palm Desert, California",program:"4-Point Recovery",schedule:{day:2,time:"02:00Z"},type:"Hybrid",verification:"Pathcheck"},
-  {audience:["Adults"],canceled:"2026-12-12T14:00:00Z",dataSource:"na",duration:90,facilitator:[202,750,968],id:4063,language:"English",location:"West Milford, New Jersey",program:"4-Point Recovery",schedule:{day:6,time:"14:00Z"},type:"Hybrid",verification:"Pathcheck"},
+  {audience:["Adults"],dataSource:"na",duration:90,facilitator:[202,750,968],id:4063,language:"English",location:"West Milford, New Jersey",program:"4-Point Recovery",schedule:{day:6,time:"14:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[284,761,1099,1289,1300,1318,1435],id:4121,language:"English",location:"Arlington Heights, Illinois",program:"4-Point Recovery",schedule:{day:6,time:"16:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:120,facilitator:[140,1655],id:4129,language:"English",location:"Ferndale, Michigan",program:"4-Point Recovery",schedule:{day:3,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Women"],dataSource:"na",duration:90,facilitator:[205],id:4143,language:"English",location:"La Crosse, Wisconsin",program:"4-Point Recovery",schedule:{day:6,time:"16:00Z"},type:"Online",verification:"Pathcheck"},
@@ -1629,4 +1629,4 @@ const facilitators = {
   3448:["Skye Ortiz"],
   3449:["Bret Fiedelman"]
 };
-const cachedAt = "2026-12-12T14:17:01Z";
+const cachedAt = "2026-12-12T17:17:01Z";
