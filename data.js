@@ -697,6 +697,7 @@ const meetings = [
   {audience:["Women"],dataSource:"na",duration:null,facilitator:[3446],id:9754,language:"English",location:"New York",program:"4-Point Recovery",schedule:{day:6,time:"18:00Z",week:[2]},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:null,facilitator:[3448],id:9756,language:"English",location:"Quincy, Massachusetts",program:"4-Point Recovery",schedule:{day:4,time:"18:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Women"],dataSource:"na",duration:null,facilitator:[3448],id:9759,language:"English",location:"Quincy, Massachusetts",program:"4-Point Recovery",schedule:{day:4,time:"17:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["LGBTQIA+"],dataSource:"na",duration:null,facilitator:[2232],id:9761,language:"English",location:"Springfield, Oregon",program:"4-Point Recovery",schedule:{day:5,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:120,facilitator:[567,568],id:98,language:"English",location:"Boston, Massachusetts",program:"4-Point Recovery",schedule:{day:3,time:"00:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Adults Welcome","Family & Friends Only"],dataSource:"uk",duration:90,facilitator:[2079,2094],id:1022,language:"English",location:"Chester, GB",program:"Family & Friends",schedule:{day:1,time:"17:00Z"},type:"Online",verification:"Non-verified"},
   {audience:["Adults Welcome","National Online Meeting"],dataSource:"uk",duration:90,facilitator:[2090],id:1056,language:"English",location:"Woking, GB",program:"SMART Recovery",schedule:{day:5,time:"10:00Z"},type:"Online",verification:"Verified"},
@@ -1632,4 +1633,4 @@ const facilitators = {
   3448:["Skye Ortiz"],
   3449:["Bret Fiedelman"]
 };
-const cachedAt = "2026-12-14T17:17:01Z";
+const cachedAt = "2026-12-14T20:17:01Z";
