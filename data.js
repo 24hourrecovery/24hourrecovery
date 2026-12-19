@@ -684,7 +684,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:null,facilitator:[3433],id:9726,language:"English",location:"Elgin, Illinois",program:"4-Point Recovery",schedule:{day:2,time:"18:00Z",week:[2,4]},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:null,facilitator:[3430],id:9731,language:"English",location:"Shively, Kentucky",program:"4-Point Recovery",schedule:{day:5,time:"00:00Z",week:[3]},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:null,facilitator:[3429],id:9735,language:"English",location:"Boston, Massachusetts",program:"4-Point Recovery",schedule:{day:2,time:"01:00Z",week:[1]},type:"Online",verification:"Pathcheck"},
-  {audience:["Adults"],dataSource:"na",duration:null,facilitator:[2227],id:9737,language:"English",location:"Chester, New Jersey",program:"4-Point Recovery",schedule:{day:4,time:"20:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults"],canceled:"2026-12-24T20:00:00Z",dataSource:"na",duration:null,facilitator:[2227],id:9737,language:"English",location:"Chester, New Jersey",program:"4-Point Recovery",schedule:{day:4,time:"20:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[317],id:9740,language:"English",location:"Williamsport, Pennsylvania",program:"4-Point Recovery",schedule:{day:1,time:"22:30Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:null,facilitator:[3439],id:9741,language:"English",location:"St. Louis, Missouri",program:"4-Point Recovery",schedule:{day:1,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:null,facilitator:[3441],id:9747,language:"English",location:"Middlesboro, Kentucky",program:"4-Point Recovery",schedule:{day:0,time:"11:00Z"},type:"Online"},
@@ -1638,4 +1638,4 @@ const facilitators = {
   3458:["Richard","National"],
   3459:["Steve C."]
 };
-const cachedAt = "2026-12-19T20:17:01Z";
+const cachedAt = "2026-12-19T23:17:02Z";
