@@ -734,7 +734,8 @@ const meetings = [
   {audience:["Women Only"],dataSource:"uk",duration:90,facilitator:[2095],id:872,language:"English",location:"Women&#039;s Support Centre, 19 High Street, Woking, GU21 6BW, GB",program:"SMART Recovery",schedule:{day:1,time:"11:30Z"},type:"In-person, Online",verification:"Verified"},
   {audience:["Adults Welcome"],dataSource:"uk",duration:60,facilitator:[1379,1380],id:879,language:"English",location:"Leicester, GB",program:"SMART Recovery",schedule:{day:1,time:"15:00Z"},type:"Online",verification:"Non-verified"},
   {audience:["Adults Welcome"],dataSource:"uk",duration:90,facilitator:[2073],id:882,language:"English",location:"Penrhyn House, Llandegai Road, Bangor, LL57 1PZ, GB",program:"SMART Recovery",schedule:{day:2,time:"10:00Z"},type:"In-person, Online",verification:"Verified"},
-  {audience:["Adults Welcome","LGBT"],dataSource:"uk",duration:90,facilitator:[2076],id:998,language:"English",location:"LGBT Foundation, Fairbairn House (2nd Floor), Manchester, M1 3NJ, GB",program:"SMART Recovery",schedule:{day:4,time:"18:00Z"},type:"Online, In-person",verification:"Verified"}
+  {audience:["Adults Welcome","LGBT"],dataSource:"uk",duration:90,facilitator:[2076],id:998,language:"English",location:"LGBT Foundation, Fairbairn House (2nd Floor), Manchester, M1 3NJ, GB",program:"SMART Recovery",schedule:{day:4,time:"18:00Z"},type:"Online, In-person",verification:"Verified"},
+  {audience:["Adults"],dataSource:"manual",duration:1440,facilitator:[291],href:"https://tinyurl.com/xmasrecovery2026",id:0,language:"English",location:"National",program:"Christmas Activity Day",time:"2026-12-25T00:00:00.000Z",type:"Online"}
 ];
 const facilitators = {
   7:["Watershed Lives Lived Well"],
@@ -1637,4 +1638,4 @@ const facilitators = {
   3458:["Richard","National"],
   3459:["Steve C."]
 };
-const cachedAt = "2026-12-19T17:17:01Z";
+const cachedAt = "2026-12-19T19:34:24Z";
