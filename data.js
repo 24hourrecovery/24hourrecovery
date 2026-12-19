@@ -99,7 +99,7 @@ const meetings = [
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2185],id:1839,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"22:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome","Drug focus"],dataSource:"au",duration:90,facilitator:[2211],id:1842,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"07:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Arabic-speaking participants only"],dataSource:"au",duration:90,facilitator:[2175],id:1845,language:"Arabic",location:"National",program:"Standard",schedule:{day:0,time:"22:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2120],id:1847,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"19:30Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["All Welcome"],canceled:"2026-12-24T19:30:00Z",dataSource:"au",duration:90,facilitator:[2120],id:1847,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"19:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],canceled:"2026-12-24T08:30:00Z",dataSource:"au",duration:60,facilitator:[2224],id:1850,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"08:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2223],id:1851,language:"English",location:"National",program:"Standard",schedule:{day:6,time:"21:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2185],id:1855,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"21:00Z"},type:"Online",verification:"Pathcheck"},
@@ -1637,4 +1637,4 @@ const facilitators = {
   3458:["Richard","National"],
   3459:["Steve C."]
 };
-const cachedAt = "2026-12-19T11:17:01Z";
+const cachedAt = "2026-12-19T14:17:02Z";
