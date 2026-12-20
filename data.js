@@ -54,7 +54,7 @@ const meetings = [
   {audience:["Men only","Porn"],dataSource:"au",duration:90,facilitator:[1771],id:1649,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"07:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Anxiety support"],canceled:"2026-12-20T23:00:00Z",dataSource:"au",duration:90,facilitator:[1117],id:1651,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1861,2009],id:1661,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"09:30Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Alcohol Focus","All Welcome"],dataSource:"au",duration:90,facilitator:[2168],id:1663,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"22:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Alcohol Focus","All Welcome"],canceled:"2026-12-25T22:00:00Z",dataSource:"au",duration:90,facilitator:[2168],id:1663,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"22:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Drug focus"],dataSource:"au",duration:90,facilitator:[1915],id:1667,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"08:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Anxiety support","Women only"],canceled:"2026-12-22T22:30:00Z",dataSource:"au",duration:90,facilitator:[1877],id:1676,language:"English",location:"National",program:"Standard",schedule:{day:2,time:"22:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Food and eating focus","Women only"],canceled:"2026-12-23T00:30:00Z",dataSource:"au",duration:90,facilitator:[1877],id:1678,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"00:30Z"},type:"Online",verification:"Pathcheck"},
@@ -114,6 +114,8 @@ const meetings = [
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[3454],id:1876,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[3451],id:1877,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"06:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2223],id:1879,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"19:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2223],id:1880,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"19:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2261],id:1881,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"05:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:90,facilitator:[56,57],id:1018,language:"English",location:"Edmonton, Alberta",program:"4-Point Recovery",schedule:{day:3,time:"01:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults Welcome"],canceled:"2026-12-24T17:00:00Z",dataSource:"ca",duration:90,facilitator:[79,81,82,1657,1742,1850],id:1151,language:"English",location:"Ottawa, Ontario",program:"4-Point Recovery",schedule:{day:4,time:"17:00Z"},type:"Online",verification:"Facilitator-provided"},
   {audience:["Adults Welcome"],canceled:"2026-12-25T01:00:00Z",dataSource:"ca",duration:60,facilitator:[2193],id:2400,language:"English",location:"Vancouver, British Columbia",program:"4-Point Recovery",schedule:{day:5,time:"01:00Z",week:[2,4]},type:"Online",verification:"Pathcheck"},
@@ -1638,4 +1640,4 @@ const facilitators = {
   3458:["Richard","National"],
   3459:["Steve C."]
 };
-const cachedAt = "2026-12-20T08:17:01Z";
+const cachedAt = "2026-12-20T11:17:01Z";
