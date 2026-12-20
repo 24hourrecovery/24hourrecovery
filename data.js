@@ -165,7 +165,7 @@ const meetings = [
   {audience:["All Welcome"],dataSource:"ca",duration:90,facilitator:[1121],id:9044,language:"English",location:"Ottawa, Ontario",program:"4-Point Recovery",schedule:{day:6,time:"23:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:90,facilitator:[1892],id:9045,language:"English",location:"Calgary, Alberta",program:"4-Point Recovery",schedule:{day:6,time:"02:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Women"],dataSource:"ca",duration:60,facilitator:[1921],id:9048,language:"English",location:"Port Coquitlam, British Columbia",program:"4-Point Recovery",schedule:{day:3,time:"18:00Z"},type:"Online",verification:"Facilitator-provided"},
-  {audience:["Adults Welcome"],canceled:"2026-12-20T19:00:00Z",dataSource:"ca",duration:120,facilitator:[1971],id:9058,language:"English",location:"Regina, Saskatchewan",program:"4-Point Recovery",schedule:{day:0,time:"19:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults Welcome"],dataSource:"ca",duration:120,facilitator:[1971],id:9058,language:"English",location:"Regina, Saskatchewan",program:"4-Point Recovery",schedule:{day:0,time:"19:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Women"],dataSource:"ca",duration:60,facilitator:[1996],id:9099,language:"English",location:"Amherst, Nova Scotia",program:"4-Point Recovery",schedule:{day:1,time:"21:30Z"},type:"Online"},
   {audience:["Men"],dataSource:"ca",duration:null,facilitator:[1388,3431,3432],id:9158,language:"English",location:"Brampton, Ontario",program:"4-Point Recovery",schedule:{day:2,time:"23:00Z"},type:"Online"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:90,facilitator:[2156],id:9163,language:"English",location:"Ontario",program:"4-Point Recovery",schedule:{day:2,time:"15:30Z"},type:"Online",verification:"Pathcheck"},
@@ -557,7 +557,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[556,875,1975],id:9018,language:"English",location:"",program:"4-Point Recovery",schedule:{day:3,time:"20:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2026],id:9023,language:"English",location:"Libertyville, Illinois",program:"4-Point Recovery",schedule:{day:2,time:"17:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2026],id:9024,language:"English",location:"Libertyville, Illinois",program:"4-Point Recovery",schedule:{day:4,time:"00:00Z"},type:"Hybrid",verification:"Pathcheck"},
-  {audience:["Adults"],canceled:"2026-12-20T19:00:00Z",dataSource:"na",duration:60,facilitator:[2050],id:9034,language:"English",location:"Wisconsin Rapids, Wisconsin",program:"4-Point Recovery",schedule:{day:0,time:"19:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults"],canceled:"2026-12-27T19:00:00Z",dataSource:"na",duration:60,facilitator:[2050],id:9034,language:"English",location:"Wisconsin Rapids, Wisconsin",program:"4-Point Recovery",schedule:{day:0,time:"19:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1690],id:9051,language:"Spanish",location:"Brownsville, Texas",program:"4-Point Recovery",schedule:{day:5,time:"16:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1984,2220,2248],id:9052,language:"English",location:"Owosso, Michigan",program:"4-Point Recovery",schedule:{day:3,time:"22:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1868],id:9055,language:"English",location:"Akron, Ohio",program:"4-Point Recovery",schedule:{day:0,time:"19:30Z"},type:"Hybrid",verification:"Pathcheck"},
@@ -626,7 +626,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2018,2046],id:9485,language:"English",location:"Long Beach, California",program:"4-Point Recovery",schedule:{day:5,time:"03:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2202,2203],id:9492,language:"English",location:"Brunswick, Maine",program:"4-Point Recovery",schedule:{day:2,time:"16:30Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Military, Veterans & First Responders Only"],canceled:"2026-12-24T01:00:00Z",dataSource:"na",duration:60,facilitator:[2028],id:9495,language:"English",location:"Richardson, Texas",program:"4-Point Recovery",schedule:{day:4,time:"01:00Z"},type:"Hybrid",verification:"Pathcheck"},
-  {audience:["Adults"],canceled:"2026-12-20T17:30:00Z",dataSource:"na",duration:60,facilitator:[2100],id:9500,language:"English",location:"Chicago, Illinois",program:"4-Point Recovery",schedule:{day:0,time:"17:30Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults"],canceled:"2026-12-27T17:30:00Z",dataSource:"na",duration:60,facilitator:[2100],id:9500,language:"English",location:"Chicago, Illinois",program:"4-Point Recovery",schedule:{day:0,time:"17:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2036,2049],id:9501,language:"English",location:"Roanoke, Virginia",program:"4-Point Recovery",schedule:{day:4,time:"15:00Z"},type:"Hybrid",verification:"Facilitator-provided"},
   {audience:["Aviation Adult Family Members and Friends"],dataSource:"na",duration:60,facilitator:[2042],id:9504,language:"English",location:"Peachtree City, Georgia",program:"Family & Friends",schedule:{day:4,time:"00:30Z",week:[1,3,-1]},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[1948,2046],id:9519,language:"English",location:"Houston, Texas",program:"4-Point Recovery",schedule:{day:4,time:"02:00Z"},type:"Online",verification:"Pathcheck"},
@@ -673,7 +673,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2236],id:9688,language:"English",location:"Plattsburgh, New York",program:"4-Point Recovery",schedule:{day:2,time:"20:30Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2236],id:9689,language:"English",location:"Plattsburgh, New York",program:"4-Point Recovery",schedule:{day:2,time:"18:00Z"},type:"Online"},
   {audience:["Men"],dataSource:"na",duration:60,facilitator:[2233],id:9693,language:"English",location:"Townsend, Tennessee",program:"4-Point Recovery",schedule:{day:1,time:"16:00Z",week:[1]},type:"Online"},
-  {audience:["Adults"],canceled:"2026-12-20T17:00:00Z",dataSource:"na",duration:60,facilitator:[2180],id:9694,language:"English",location:"Madison, Wisconsin",program:"4-Point Recovery",schedule:{day:0,time:"17:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults"],canceled:"2026-12-27T17:00:00Z",dataSource:"na",duration:60,facilitator:[2180],id:9694,language:"English",location:"Madison, Wisconsin",program:"4-Point Recovery",schedule:{day:0,time:"17:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2239],id:9695,language:"English",location:"Fallbrook, California",program:"4-Point Recovery",schedule:{day:6,time:"19:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2239],id:9696,language:"English",location:"Fallbrook, California",program:"4-Point Recovery",schedule:{day:3,time:"02:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1948,2194],id:9698,language:"English",location:"Casper, Wyoming",program:"4-Point Recovery",schedule:{day:6,time:"06:15Z"},type:"Online",verification:"Pathcheck"},
@@ -1641,4 +1641,4 @@ const facilitators = {
   3458:["Richard","National"],
   3459:["Steve C."]
 };
-const cachedAt = "2026-12-20T17:17:01Z";
+const cachedAt = "2026-12-20T20:17:01Z";
