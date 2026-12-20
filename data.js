@@ -10,7 +10,7 @@ const meetings = [
   {audience:["All Welcome","Gaming and Gambling"],canceled:"2026-12-25T00:00:00Z",dataSource:"au",duration:90,facilitator:[20],id:1039,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],canceled:"2026-12-25T01:30:00Z",dataSource:"au",duration:60,facilitator:[21],id:1041,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"01:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[15,16],id:1043,language:"English",location:"Perth, Western Australia",program:"Standard",schedule:{day:5,time:"06:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Women only"],canceled:"2026-12-20T06:00:00Z",dataSource:"au",duration:90,facilitator:[671],id:1045,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"06:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Women only"],canceled:"2026-12-27T06:00:00Z",dataSource:"au",duration:90,facilitator:[671],id:1045,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"06:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[23],id:1047,language:"English",location:"National",program:"Family & Friends",schedule:{day:2,time:"07:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],canceled:"2026-12-21T02:00:00Z",dataSource:"au",duration:60,facilitator:[24],id:1065,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"02:00Z"},type:"Online",verification:"Facilitator-provided"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1291],id:1071,language:"English",location:"Frankston, Victoria",program:"Standard",schedule:{day:1,time:"23:00Z"},type:"Both",verification:"Facilitator-provided"},
@@ -1638,4 +1638,4 @@ const facilitators = {
   3458:["Richard","National"],
   3459:["Steve C."]
 };
-const cachedAt = "2026-12-20T05:17:02Z";
+const cachedAt = "2026-12-20T08:17:01Z";
