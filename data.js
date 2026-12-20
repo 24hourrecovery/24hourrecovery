@@ -110,7 +110,7 @@ const meetings = [
   {audience:["Women only"],dataSource:"au",duration:90,facilitator:[3382],id:1865,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"00:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Women only"],dataSource:"au",duration:90,facilitator:[3382],id:1866,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"22:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[3447],id:1868,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"08:30Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["All Welcome"],canceled:"2026-12-20T11:00:00Z",dataSource:"au",duration:90,facilitator:[2171],id:1869,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"11:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2171],id:1869,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"11:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[3454],id:1876,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[3451],id:1877,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"06:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2223],id:1879,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"19:00Z"},type:"Online",verification:"Pathcheck"},
@@ -165,7 +165,7 @@ const meetings = [
   {audience:["All Welcome"],dataSource:"ca",duration:90,facilitator:[1121],id:9044,language:"English",location:"Ottawa, Ontario",program:"4-Point Recovery",schedule:{day:6,time:"23:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:90,facilitator:[1892],id:9045,language:"English",location:"Calgary, Alberta",program:"4-Point Recovery",schedule:{day:6,time:"02:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Women"],dataSource:"ca",duration:60,facilitator:[1921],id:9048,language:"English",location:"Port Coquitlam, British Columbia",program:"4-Point Recovery",schedule:{day:3,time:"18:00Z"},type:"Online",verification:"Facilitator-provided"},
-  {audience:["Adults Welcome"],dataSource:"ca",duration:120,facilitator:[1971],id:9058,language:"English",location:"Regina, Saskatchewan",program:"4-Point Recovery",schedule:{day:0,time:"19:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults Welcome"],canceled:"2026-12-20T19:00:00Z",dataSource:"ca",duration:120,facilitator:[1971],id:9058,language:"English",location:"Regina, Saskatchewan",program:"4-Point Recovery",schedule:{day:0,time:"19:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Women"],dataSource:"ca",duration:60,facilitator:[1996],id:9099,language:"English",location:"Amherst, Nova Scotia",program:"4-Point Recovery",schedule:{day:1,time:"21:30Z"},type:"Online"},
   {audience:["Men"],dataSource:"ca",duration:null,facilitator:[1388,3431,3432],id:9158,language:"English",location:"Brampton, Ontario",program:"4-Point Recovery",schedule:{day:2,time:"23:00Z"},type:"Online"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:90,facilitator:[2156],id:9163,language:"English",location:"Ontario",program:"4-Point Recovery",schedule:{day:2,time:"15:30Z"},type:"Online",verification:"Pathcheck"},
@@ -1640,4 +1640,4 @@ const facilitators = {
   3458:["Richard","National"],
   3459:["Steve C."]
 };
-const cachedAt = "2026-12-20T11:17:01Z";
+const cachedAt = "2026-12-20T14:17:01Z";
