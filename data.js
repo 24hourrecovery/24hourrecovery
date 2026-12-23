@@ -15,7 +15,7 @@ const meetings = [
   {audience:["All Welcome"],dataSource:"au",duration:60,facilitator:[24],id:1065,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"02:00Z"},type:"Online",verification:"Facilitator-provided"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1291],id:1071,language:"English",location:"Frankston, Victoria",program:"Standard",schedule:{day:1,time:"23:00Z"},type:"Both",verification:"Facilitator-provided"},
   {audience:["All Welcome"],canceled:"2026-12-28T02:30:00Z",dataSource:"au",duration:90,facilitator:[2038],id:1101,language:"English",location:"Regional",program:"Standard",schedule:{day:1,time:"02:30Z"},type:"Online",verification:"Facilitator-provided"},
-  {audience:["Drug and Alcohol Focus","Youth only"],canceled:"2026-12-23T08:00:00Z",dataSource:"au",duration:90,facilitator:[1053],id:1107,language:"English",location:"National",program:"Youth",schedule:{day:3,time:"08:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Drug and Alcohol Focus","Youth only"],canceled:"2026-12-30T08:00:00Z",dataSource:"au",duration:90,facilitator:[1053],id:1107,language:"English",location:"National",program:"Youth",schedule:{day:3,time:"08:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["LGBTQIA+ only"],dataSource:"au",duration:90,facilitator:[29,1557],id:1126,language:"English",location:"National",program:"Standard",schedule:{day:2,time:"07:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],canceled:"2026-12-29T07:30:00Z",dataSource:"au",duration:90,facilitator:[2133],id:1129,language:"English",location:"National",program:"Standard",schedule:{day:2,time:"07:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],canceled:"2026-12-28T03:30:00Z",dataSource:"au",duration:90,facilitator:[32],id:1182,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"03:30Z"},type:"Online",verification:"Pathcheck"},
@@ -77,7 +77,7 @@ const meetings = [
   {audience:["ADHD only"],canceled:"2026-12-27T23:00:00Z",dataSource:"au",duration:90,facilitator:[2010],id:1785,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["New parents"],canceled:"2026-12-28T09:00:00Z",dataSource:"au",duration:90,facilitator:[2126],id:1786,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"09:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Gambling focus"],canceled:"2026-12-28T23:30:00Z",dataSource:"au",duration:null,facilitator:[3462,3463],id:1787,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"23:30Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Gambling focus"],dataSource:"au",duration:90,facilitator:[2113],id:1791,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"09:30Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Gambling focus"],canceled:"2026-12-30T09:30:00Z",dataSource:"au",duration:90,facilitator:[2113],id:1791,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"09:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],canceled:"2026-12-24T09:30:00Z",dataSource:"au",duration:90,facilitator:[2113],id:1792,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"09:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Young Adults (18–26 years)"],canceled:"2026-12-26T10:00:00Z",dataSource:"au",duration:90,facilitator:[2121],id:1794,language:"English",location:"National",program:"Standard",schedule:{day:6,time:"10:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Young Adults (18–26 years)"],canceled:"2026-12-25T10:00:00Z",dataSource:"au",duration:90,facilitator:[2121],id:1795,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"10:00Z"},type:"Online",verification:"Pathcheck"},
@@ -509,7 +509,6 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[284,1099,2247],id:8531,language:"English",location:"Crystal Lake, Illinois",program:"4-Point Recovery",schedule:{day:2,time:"01:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["LGBTQIA+"],canceled:"2026-12-29T18:00:00Z",dataSource:"na",duration:60,facilitator:[2024],id:8588,language:"English",location:"Waco, Texas",program:"4-Point Recovery",schedule:{day:2,time:"18:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1984,2220],id:8609,language:"English",location:"Flint, Michigan",program:"4-Point Recovery",schedule:{day:5,time:"22:00Z"},type:"Hybrid",verification:"Pathcheck"},
-  {audience:["Adults"],canceled:"2026-12-29T01:00:00Z",dataSource:"na",duration:60,facilitator:[1712],id:8621,language:"English",location:"Chanute, Kansas",program:"4-Point Recovery",schedule:{day:2,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[745,1640],id:8651,language:"English",location:"Naugatuck, Connecticut",program:"4-Point Recovery",schedule:{day:4,time:"13:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[1366],id:8654,language:"English",location:"Lancaster, Texas",program:"4-Point Recovery",schedule:{day:5,time:"19:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Teens (13-17)"],dataSource:"na",duration:60,facilitator:[1315],id:8671,language:"English",location:"Westport, Connecticut",program:"4-Point Recovery",schedule:{day:3,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
@@ -1274,7 +1273,6 @@ const facilitators = {
   1703:["Alwyne"],
   1706:["Lindsay Elmgren"],
   1707:["Ashwin Thind"],
-  1712:["Zoel Lopez"],
   1721:["Ryan","Arizona"],
   1722:["Jim"],
   1727:["Alexis"],
@@ -1656,4 +1654,4 @@ const facilitators = {
   3465:["Brandi P."],
   3466:["Kal Duval"]
 };
-const cachedAt = "2026-12-23T08:17:02Z";
+const cachedAt = "2026-12-23T11:17:02Z";
