@@ -89,7 +89,7 @@ const meetings = [
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2120],id:1803,language:"English",location:"National",program:"Standard",schedule:{day:2,time:"18:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],canceled:"2026-12-30T18:30:00Z",dataSource:"au",duration:90,facilitator:[2120],id:1809,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"18:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2171],id:1816,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"08:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["All Welcome","Women only"],dataSource:"au",duration:90,facilitator:[2175],id:1825,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["All Welcome","Women only"],canceled:"2026-12-25T00:00:00Z",dataSource:"au",duration:90,facilitator:[2175],id:1825,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Women only"],dataSource:"au",duration:90,facilitator:[2181],id:1832,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Women only"],dataSource:"au",duration:90,facilitator:[2181],id:1833,language:"English",location:"National",program:"Standard",schedule:{day:6,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Drug focus","Youth only"],canceled:"2026-12-29T04:30:00Z",dataSource:"au",duration:60,facilitator:[781,3399],id:1835,language:"English",location:"Mount Druitt, New South Wales",program:"Youth",schedule:{day:2,time:"04:30Z"},type:"Both",verification:"Pathcheck"},
@@ -1655,4 +1655,4 @@ const facilitators = {
   3466:["Kal Duval"],
   3467:["Michael McGruder"]
 };
-const cachedAt = "2026-12-24T11:17:01Z";
+const cachedAt = "2026-12-24T14:17:02Z";
