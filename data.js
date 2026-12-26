@@ -667,7 +667,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[1528,2207,2222],id:9666,language:"English",location:"",program:"4-Point Recovery",schedule:{day:4,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Young Adults (18-30)"],dataSource:"na",duration:60,facilitator:[2221],id:9678,language:"English",location:"Braintree, Massachusetts",program:"4-Point Recovery",schedule:{day:3,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],canceled:"2026-12-28T14:00:00Z",dataSource:"na",duration:60,facilitator:[2167],id:9679,language:"English",location:"Elizabeth City, North Carolina",program:"4-Point Recovery",schedule:{day:1,time:"14:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2225],id:9680,language:"English",location:"Brighton, Michigan",program:"4-Point Recovery",schedule:{day:4,time:"22:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults"],canceled:"2026-12-31T22:00:00Z",dataSource:"na",duration:60,facilitator:[2225],id:9680,language:"English",location:"Brighton, Michigan",program:"4-Point Recovery",schedule:{day:4,time:"22:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Young Adults (18-30)"],dataSource:"na",duration:60,facilitator:[2229],id:9682,language:"English",location:"Los Angeles, California",program:"4-Point Recovery",schedule:{day:0,time:"16:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2236],id:9688,language:"English",location:"Plattsburgh, New York",program:"4-Point Recovery",schedule:{day:2,time:"20:30Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2236],id:9689,language:"English",location:"Plattsburgh, New York",program:"4-Point Recovery",schedule:{day:2,time:"18:00Z"},type:"Online"},
@@ -1650,4 +1650,4 @@ const facilitators = {
   3466:["Kal Duval"],
   3467:["Michael McGruder"]
 };
-const cachedAt = "2026-12-26T11:17:02Z";
+const cachedAt = "2026-12-26T14:17:02Z";
