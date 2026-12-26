@@ -34,7 +34,7 @@ const meetings = [
   {audience:["All Welcome","Autism"],dataSource:"au",duration:90,facilitator:[689,1304,1308],id:1422,language:"English",location:"National",program:"Standard",schedule:{day:6,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome","Drug focus"],canceled:"2027-01-01T04:00:00Z",dataSource:"au",duration:90,facilitator:[2108],id:1436,language:"English",location:"National",program:"Family & Friends",schedule:{day:5,time:"04:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1167],id:1463,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"03:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1915],id:1466,language:"English",location:"National",program:"Standard",schedule:{day:6,time:"08:30Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["All Welcome"],canceled:"2026-12-26T08:30:00Z",dataSource:"au",duration:90,facilitator:[1915],id:1466,language:"English",location:"National",program:"Standard",schedule:{day:6,time:"08:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],canceled:"2027-01-01T06:30:00Z",dataSource:"au",duration:90,facilitator:[1167],id:1471,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"06:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1582],id:1473,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"08:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Men only"],dataSource:"au",duration:90,facilitator:[604],id:1494,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"09:00Z"},type:"Online",verification:"Pathcheck"},
@@ -1650,4 +1650,4 @@ const facilitators = {
   3466:["Kal Duval"],
   3467:["Michael McGruder"]
 };
-const cachedAt = "2026-12-26T05:17:01Z";
+const cachedAt = "2026-12-26T08:17:01Z";
