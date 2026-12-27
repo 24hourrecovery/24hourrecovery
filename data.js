@@ -655,7 +655,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[278,1987],id:962,language:"English",location:"Bowie, Maryland",program:"4-Point Recovery",schedule:{day:6,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[1858],id:9623,language:"English",location:"Hinsdale, Illinois",program:"4-Point Recovery",schedule:{day:0,time:"15:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],canceled:"2027-01-01T00:00:00Z",dataSource:"na",duration:60,facilitator:[2180],id:9625,language:"English",location:"Madison, Wisconsin",program:"4-Point Recovery",schedule:{day:5,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Adults"],canceled:"2026-12-27T00:00:00Z",dataSource:"na",duration:60,facilitator:[2180],id:9628,language:"English",location:"Madison, Wisconsin",program:"4-Point Recovery",schedule:{day:0,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults"],canceled:"2027-01-03T00:00:00Z",dataSource:"na",duration:60,facilitator:[2180],id:9628,language:"English",location:"Madison, Wisconsin",program:"4-Point Recovery",schedule:{day:0,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Men"],dataSource:"na",duration:90,facilitator:[2183],id:9633,language:"English",location:"Kirkland, Washington",program:"4-Point Recovery",schedule:{day:6,time:"04:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Military, Veterans & First Responders Only"],dataSource:"na",duration:60,facilitator:[1276,2190,2192],id:9636,language:"English",location:"",program:"4-Point Recovery",schedule:{day:3,time:"13:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Women"],dataSource:"na",duration:60,facilitator:[2201],id:9640,language:"English",location:"College Park, Maryland",program:"4-Point Recovery",schedule:{day:0,time:"13:00Z"},type:"Online",verification:"Pathcheck"},
@@ -704,7 +704,7 @@ const meetings = [
   {audience:["LGBTQIA+"],dataSource:"na",duration:90,facilitator:[3461],id:9780,language:"English",location:"St. Louis, Missouri",program:"4-Point Recovery",schedule:{day:4,time:"16:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:null,facilitator:[3460],id:9781,language:"English",location:"Hazel Park, Michigan",program:"4-Point Recovery",schedule:{day:4,time:"23:30Z",week:[1,2,3,4]},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:null,facilitator:[1848],id:9785,language:"English",location:"Bowling Green, Kentucky",program:"4-Point Recovery",schedule:{day:5,time:"22:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Adults"],dataSource:"na",duration:90,facilitator:[3464],id:9788,language:"English",location:"St. Louis, Missouri",program:"4-Point Recovery",schedule:{day:0,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults"],dataSource:"na",duration:90,facilitator:[3464],id:9788,language:"English",location:"St. Louis, Missouri",program:"4-Point Recovery",schedule:{day:1,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["LGBTQIA+"],dataSource:"na",duration:null,facilitator:[3466],id:9789,language:"English",location:"Eugene, Oregon",program:"4-Point Recovery",schedule:{day:3,time:"22:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:120,facilitator:[567,568],id:98,language:"English",location:"Boston, Massachusetts",program:"4-Point Recovery",schedule:{day:3,time:"00:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Adults Welcome","Family & Friends Only"],canceled:"2026-12-28T17:00:00Z",dataSource:"uk",duration:90,facilitator:[2079,2094],id:1022,language:"English",location:"Chester, GB",program:"Family & Friends",schedule:{day:1,time:"17:00Z"},type:"Online",verification:"Non-verified"},
@@ -1649,4 +1649,4 @@ const facilitators = {
   3466:["Kal Duval"],
   3467:["Michael McGruder"]
 };
-const cachedAt = "2026-12-26T23:17:01Z";
+const cachedAt = "2026-12-27T02:17:02Z";
