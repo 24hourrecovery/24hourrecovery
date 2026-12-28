@@ -75,7 +75,7 @@ const meetings = [
   {audience:["Anxiety support"],canceled:"2026-12-31T07:30:00Z",dataSource:"au",duration:90,facilitator:[1831],id:1775,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"07:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome","Family, friends and carers"],dataSource:"au",duration:90,facilitator:[2103],id:1781,language:"English",location:"National",program:"Family & Friends",schedule:{day:1,time:"02:30Z"},type:"Online"},
   {audience:["ADHD only"],canceled:"2027-01-03T23:00:00Z",dataSource:"au",duration:90,facilitator:[2010],id:1785,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["New parents"],canceled:"2026-12-28T09:00:00Z",dataSource:"au",duration:90,facilitator:[2126],id:1786,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"09:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["New parents"],canceled:"2027-01-04T09:00:00Z",dataSource:"au",duration:90,facilitator:[2126],id:1786,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"09:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Gambling focus"],canceled:"2026-12-28T23:30:00Z",dataSource:"au",duration:null,facilitator:[3462,3463],id:1787,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"23:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Gambling focus"],canceled:"2026-12-30T09:30:00Z",dataSource:"au",duration:90,facilitator:[2113],id:1791,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"09:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],canceled:"2026-12-31T09:30:00Z",dataSource:"au",duration:90,facilitator:[2113],id:1792,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"09:30Z"},type:"Online",verification:"Pathcheck"},
@@ -1645,4 +1645,4 @@ const facilitators = {
   3466:["Kal Duval"],
   3467:["Michael McGruder"]
 };
-const cachedAt = "2026-12-28T08:17:01Z";
+const cachedAt = "2026-12-28T11:17:01Z";
