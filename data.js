@@ -17,7 +17,7 @@ const meetings = [
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2038],id:1101,language:"English",location:"Regional",program:"Standard",schedule:{day:1,time:"02:30Z"},type:"Online",verification:"Facilitator-provided"},
   {audience:["Drug and Alcohol Focus","Youth only"],canceled:"2026-12-30T08:00:00Z",dataSource:"au",duration:90,facilitator:[1053],id:1107,language:"English",location:"National",program:"Youth",schedule:{day:3,time:"08:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["LGBTQIA+ only"],dataSource:"au",duration:90,facilitator:[29,1557],id:1126,language:"English",location:"National",program:"Standard",schedule:{day:2,time:"07:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["All Welcome"],canceled:"2026-12-29T07:30:00Z",dataSource:"au",duration:90,facilitator:[2133],id:1129,language:"English",location:"National",program:"Standard",schedule:{day:2,time:"07:30Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["All Welcome"],canceled:"2027-01-05T07:30:00Z",dataSource:"au",duration:90,facilitator:[2133],id:1129,language:"English",location:"National",program:"Standard",schedule:{day:2,time:"07:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[32],id:1182,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"03:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[33],id:1192,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"03:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["LGBTQIA+ only"],dataSource:"au",duration:90,facilitator:[29,1995],id:1216,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"07:00Z"},type:"Online",verification:"Pathcheck"},
@@ -28,7 +28,7 @@ const meetings = [
   {audience:["Youth only"],canceled:"2026-12-31T23:00:00Z",dataSource:"au",duration:90,facilitator:[683],id:1285,language:"English",location:"Nowra, New South Wales",program:"Youth",schedule:{day:4,time:"23:00Z"},type:"Both",verification:"Pathcheck"},
   {audience:["Drug and Alcohol Focus","People living in New Zealand only"],canceled:"2026-12-30T05:00:00Z",dataSource:"au",duration:90,facilitator:[1457],id:1290,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"05:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[46,713],id:1294,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"07:30Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Life beyond addiction"],canceled:"2026-12-29T08:30:00Z",dataSource:"au",duration:90,facilitator:[671,689],id:1336,language:"English",location:"National",program:"Standard",schedule:{day:2,time:"08:30Z"},type:"Online"},
+  {audience:["Life beyond addiction"],dataSource:"au",duration:90,facilitator:[671,689],id:1336,language:"English",location:"National",program:"Standard",schedule:{day:2,time:"08:30Z"},type:"Online"},
   {audience:["Drug and Alcohol Focus","LGBTQIA+ only"],canceled:"2026-12-31T06:30:00Z",dataSource:"au",duration:90,facilitator:[1845,1846,1847],id:1366,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"06:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Sex Worker"],dataSource:"au",duration:90,facilitator:[1943,1944],id:1405,language:"English",location:"Sydney, New South Wales",program:"Standard",schedule:{day:1,time:"04:00Z"},type:"Both",verification:"Facilitator-provided"},
   {audience:["All Welcome","Autism"],dataSource:"au",duration:90,facilitator:[689,1304,1308],id:1422,language:"English",location:"National",program:"Standard",schedule:{day:6,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
@@ -110,7 +110,7 @@ const meetings = [
   {audience:["Women only"],dataSource:"au",duration:90,facilitator:[3382],id:1866,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"22:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[3447],id:1868,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"08:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2171],id:1869,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"11:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[3454],id:1876,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["All Welcome"],canceled:"2027-01-04T01:00:00Z",dataSource:"au",duration:90,facilitator:[3454],id:1876,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[3451],id:1877,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"06:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2223],id:1879,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"19:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2223],id:1880,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"19:00Z"},type:"Online",verification:"Pathcheck"},
@@ -1645,4 +1645,4 @@ const facilitators = {
   3468:["Paul J"],
   3469:["Kelly Larsen"]
 };
-const cachedAt = "2026-12-29T08:17:01Z";
+const cachedAt = "2026-12-29T11:17:01Z";
