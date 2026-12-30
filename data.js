@@ -156,7 +156,7 @@ const meetings = [
   {audience:["Youth/Young Adults (16-25)"],dataSource:"ca",duration:90,facilitator:[1841],id:8954,language:"English",location:"Hamilton, Ontario",program:"4-Point Recovery",schedule:{day:2,time:"22:30Z"},type:"Hybrid",verification:"Facilitator-provided"},
   {audience:["Adults Welcome","All Welcome"],dataSource:"ca",duration:60,facilitator:[371],id:9012,language:"Spanish",location:"Toronto, Ontario",program:"4-Point Recovery",schedule:{day:6,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Military, Veterans & First Responders"],dataSource:"ca",duration:60,facilitator:[1675,1865],id:9014,language:"English",location:"Fredericton, New Brunswick",program:"4-Point Recovery",schedule:{day:0,time:"23:30Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Family & Friends Only"],dataSource:"ca",duration:60,facilitator:[1675,1865],id:9015,language:"English",location:"Fredericton, New Brunswick",program:"Family & Friends",schedule:{day:3,time:"23:30Z"},type:"Online"},
+  {audience:["Family & Friends Only"],canceled:"2026-12-30T23:30:00Z",dataSource:"ca",duration:60,facilitator:[1675,1865],id:9015,language:"English",location:"Fredericton, New Brunswick",program:"Family & Friends",schedule:{day:3,time:"23:30Z"},type:"Online"},
   {audience:["Family & Friends Only"],dataSource:"ca",duration:90,facilitator:[1699,1733,1736,1737],id:9021,language:"French",location:"Ottawa, Ontario",program:"Family & Friends",schedule:{day:1,time:"23:30Z",week:[2]},type:"Online"},
   {audience:["All Welcome"],dataSource:"ca",duration:90,facilitator:[2166],id:9026,language:"English",location:"Kingston, Ontario",program:"4-Point Recovery",schedule:{day:6,time:"19:00Z",week:[1]},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"ca",duration:90,facilitator:[1773],id:9028,language:"English",location:"Pointe-Claire, Quebec",program:"4-Point Recovery",schedule:{day:5,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
@@ -452,7 +452,7 @@ const meetings = [
   {audience:["Adult Family Members and Friends","LGBTQIA+"],dataSource:"na",duration:90,facilitator:[543],id:7864,language:"Russian",location:"Portland, Oregon",program:"Family & Friends",schedule:{day:6,time:"16:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[544],id:7867,language:"English",location:"Trinidad, California",program:"4-Point Recovery",schedule:{day:4,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[555],id:7919,language:"English",location:"York, Pennsylvania",program:"Successful Life Skills",schedule:{day:5,time:"01:00Z",week:[2,3,4,-1]},type:"Online",verification:"Pathcheck"},
-  {audience:["Adults"],canceled:"2026-12-30T22:00:00Z",dataSource:"na",duration:60,facilitator:[962,963],id:7974,language:"English",location:"South Bend, Indiana",program:"4-Point Recovery",schedule:{day:3,time:"22:00Z"},type:"Online",verification:"Facilitator-provided"},
+  {audience:["Adults"],dataSource:"na",duration:60,facilitator:[962,963],id:7974,language:"English",location:"South Bend, Indiana",program:"4-Point Recovery",schedule:{day:3,time:"22:00Z"},type:"Online",verification:"Facilitator-provided"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2104],id:7983,language:"English",location:"Fountain City, Wisconsin",program:"4-Point Recovery",schedule:{day:1,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[722],id:7990,language:"English",location:"Newberry Township, Pennsylvania",program:"4-Point Recovery",schedule:{day:2,time:"14:00Z",week:[3]},type:"Online",verification:"Pathcheck"},
   {audience:["Adult Family Members and Friends"],dataSource:"na",duration:60,facilitator:[675],id:8002,language:"English",location:"New York, New York",program:"Family & Friends",schedule:{day:4,time:"18:00Z"},type:"Online"},
@@ -677,7 +677,7 @@ const meetings = [
   {audience:["Young Adults (18-30)"],dataSource:"na",duration:60,facilitator:[2242],id:9701,language:"English",location:"Raleigh, North Carolina",program:"Family & Friends",schedule:{day:2,time:"23:30Z",week:[1,3]},type:"Hybrid"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2243],id:9703,language:"English",location:"Goleta, California",program:"4-Point Recovery",schedule:{day:3,time:"01:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2250],id:9716,language:"English",location:"Kansas City, Missouri",program:"4-Point Recovery",schedule:{day:1,time:"03:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Men"],dataSource:"na",duration:60,facilitator:[2099],id:9719,language:"English",location:"Indian Springs Village, Alabama",program:"4-Point Recovery",schedule:{day:4,time:"02:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Men"],canceled:"2026-12-31T02:00:00Z",dataSource:"na",duration:60,facilitator:[2099],id:9719,language:"English",location:"Indian Springs Village, Alabama",program:"4-Point Recovery",schedule:{day:4,time:"02:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2263],id:9723,language:"English",location:"Mantua Township, New Jersey",program:"4-Point Recovery",schedule:{day:2,time:"22:00Z",week:[3]},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:null,facilitator:[3433],id:9726,language:"English",location:"Elgin, Illinois",program:"4-Point Recovery",schedule:{day:2,time:"18:00Z",week:[2,4]},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:null,facilitator:[3430],id:9731,language:"English",location:"Shively, Kentucky",program:"4-Point Recovery",schedule:{day:5,time:"00:00Z",week:[3]},type:"Online",verification:"Pathcheck"},
@@ -1641,4 +1641,4 @@ const facilitators = {
   3470:["Rebecca"],
   3471:["Temple N."]
 };
-const cachedAt = "2026-12-30T20:17:01Z";
+const cachedAt = "2026-12-30T23:17:01Z";
