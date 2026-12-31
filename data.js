@@ -484,7 +484,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[100,101,855],id:8302,language:"English",location:"Overland Park, Kansas",program:"4-Point Recovery",schedule:{day:4,time:"01:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[842,2218,2219],id:8306,language:"English",location:"Wallingford, Connecticut",program:"4-Point Recovery",schedule:{day:3,time:"00:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Women"],dataSource:"na",duration:60,facilitator:[890],id:8307,language:"English",location:"Vernon, Connecticut",program:"4-Point Recovery",schedule:{day:3,time:"14:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Adults"],dataSource:"na",duration:60,facilitator:[847],id:8315,language:"English",location:"Cumberland, Maryland",program:"4-Point Recovery",schedule:{day:3,time:"11:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults"],dataSource:"na",duration:60,facilitator:[847],id:8315,language:"English",location:"Cumberland, Maryland",program:"4-Point Recovery",schedule:{day:4,time:"12:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[658],id:8318,language:"English",location:"Palm Springs, California",program:"4-Point Recovery",schedule:{day:3,time:"21:00Z"},type:"Online",verification:"Facilitator-provided"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[774],id:8324,language:"English",location:"Portland, Oregon",program:"4-Point Recovery",schedule:{day:2,time:"03:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Military, Veterans & First Responders Only"],dataSource:"na",duration:90,facilitator:[1276,2190,2192],id:8337,language:"English",location:"",program:"4-Point Recovery",schedule:{day:0,time:"02:00Z"},type:"Online",verification:"Pathcheck"},
@@ -694,7 +694,6 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[3450],id:9764,language:"English",location:"Austin, Texas",program:"4-Point Recovery",schedule:{day:2,time:"01:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[3452],id:9766,language:"English",location:"Marshfield, Wisconsin",program:"4-Point Recovery",schedule:{day:3,time:"00:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:null,facilitator:[3456],id:9772,language:"English",location:"Northbrook, Illinois",program:"4-Point Recovery",schedule:{day:2,time:"16:00Z"},type:"Hybrid",verification:"Pathcheck"},
-  {audience:["Adults"],dataSource:"na",duration:null,facilitator:[3460],id:9781,language:"English",location:"Hazel Park, Michigan",program:"4-Point Recovery",schedule:{day:4,time:"23:30Z",week:[1,2,3,4]},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:null,facilitator:[1848],id:9785,language:"English",location:"Bowling Green, Kentucky",program:"4-Point Recovery",schedule:{day:5,time:"22:00Z"},type:"Hybrid",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[3464],id:9788,language:"English",location:"St. Louis, Missouri",program:"4-Point Recovery",schedule:{day:1,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["LGBTQIA+"],dataSource:"na",duration:null,facilitator:[3466],id:9789,language:"English",location:"Eugene, Oregon",program:"4-Point Recovery",schedule:{day:3,time:"22:00Z"},type:"Online",verification:"Pathcheck"},
@@ -1628,7 +1627,6 @@ const facilitators = {
   3457:["Spencer Owens"],
   3458:["Richard","National"],
   3459:["Steve C."],
-  3460:["Rachel Boyle"],
   3461:["Scout Fraser"],
   3462:["Bec"],
   3463:["Bronwyn"],
@@ -1641,4 +1639,4 @@ const facilitators = {
   3470:["Rebecca"],
   3471:["Temple N."]
 };
-const cachedAt = "2026-12-31T11:17:01Z";
+const cachedAt = "2026-12-31T14:17:01Z";
