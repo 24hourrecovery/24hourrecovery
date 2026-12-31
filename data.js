@@ -171,7 +171,7 @@ const meetings = [
   {audience:["Adults Welcome"],dataSource:"ca",duration:60,facilitator:[2158],id:9164,language:"French",location:"Montreal, Quebec",program:"4-Point Recovery",schedule:{day:2,time:"03:00Z"},type:"Online"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:90,facilitator:[2156],id:9168,language:"English",location:"Ontario",program:"4-Point Recovery",schedule:{day:2,time:"17:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults Welcome"],dataSource:"ca",duration:60,facilitator:[2206],id:9171,language:"English",location:"Gatineau, Quebec",program:"4-Point Recovery",schedule:{day:2,time:"17:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Adults Welcome"],canceled:"2026-12-31T15:30:00Z",dataSource:"ca",duration:90,facilitator:[2156],id:9173,language:"English",location:"Ontario",program:"4-Point Recovery",schedule:{day:4,time:"15:30Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults Welcome"],dataSource:"ca",duration:90,facilitator:[2156],id:9173,language:"English",location:"Ontario",program:"4-Point Recovery",schedule:{day:4,time:"15:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults Welcome"],canceled:"2026-12-31T17:30:00Z",dataSource:"ca",duration:90,facilitator:[2156],id:9174,language:"English",location:"Ontario",program:"4-Point Recovery",schedule:{day:4,time:"17:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Family & Friends Only"],dataSource:"ca",duration:90,facilitator:[1121],id:9180,language:"English",location:"Ottawa, Ontario",program:"Family & Friends",schedule:{day:2,time:"23:15Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults Welcome","Men"],dataSource:"ca",duration:null,facilitator:[3423],id:9182,language:"English",location:"Toronto, Ontario",program:"4-Point Recovery",schedule:{day:1,time:"01:00Z"},type:"Online"},
@@ -1639,4 +1639,4 @@ const facilitators = {
   3470:["Rebecca"],
   3471:["Temple N."]
 };
-const cachedAt = "2026-12-31T14:17:01Z";
+const cachedAt = "2026-12-31T17:17:01Z";
