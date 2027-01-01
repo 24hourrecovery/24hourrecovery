@@ -35,7 +35,7 @@ const meetings = [
   {audience:["All Welcome","Drug focus"],dataSource:"au",duration:90,facilitator:[2108],id:1436,language:"English",location:"National",program:"Family & Friends",schedule:{day:5,time:"04:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1167],id:1463,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"03:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1915],id:1466,language:"English",location:"National",program:"Standard",schedule:{day:6,time:"08:30Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["All Welcome"],canceled:"2027-01-01T06:30:00Z",dataSource:"au",duration:90,facilitator:[1167],id:1471,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"06:30Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["All Welcome"],canceled:"2027-01-08T06:30:00Z",dataSource:"au",duration:90,facilitator:[1167],id:1471,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"06:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[1582],id:1473,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"08:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Men only"],dataSource:"au",duration:90,facilitator:[604],id:1494,language:"English",location:"National",program:"Standard",schedule:{day:3,time:"09:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Alcohol Focus","All Welcome"],dataSource:"au",duration:90,facilitator:[1384],id:1500,language:"English",location:"National",program:"Standard",schedule:{day:1,time:"09:00Z"},type:"Online",verification:"Pathcheck"},
@@ -81,7 +81,7 @@ const meetings = [
   {audience:["All Welcome"],canceled:"2027-01-07T09:30:00Z",dataSource:"au",duration:90,facilitator:[2113],id:1792,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"09:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Young Adults (18–26 years)"],canceled:"2027-01-02T10:00:00Z",dataSource:"au",duration:90,facilitator:[2121],id:1794,language:"English",location:"National",program:"Standard",schedule:{day:6,time:"10:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Young Adults (18–26 years)"],canceled:"2027-01-01T10:00:00Z",dataSource:"au",duration:90,facilitator:[2121],id:1795,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"10:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["All Welcome"],canceled:"2027-01-01T06:30:00Z",dataSource:"au",duration:90,facilitator:[2120],id:1796,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"06:30Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2120],id:1796,language:"English",location:"National",program:"Standard",schedule:{day:5,time:"06:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2130],id:1797,language:"English",location:"National",program:"Standard",schedule:{day:4,time:"08:30Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Gambling focus"],dataSource:"au",duration:90,facilitator:[2128],id:1800,language:"English",location:"National",program:"Standard",schedule:{day:2,time:"05:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["All Welcome"],dataSource:"au",duration:90,facilitator:[2120],id:1801,language:"English",location:"National",program:"Standard",schedule:{day:0,time:"18:30Z"},type:"Online",verification:"Pathcheck"},
@@ -425,7 +425,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[278,505],id:747,language:"English",location:"Laurel, Maryland",program:"4-Point Recovery",schedule:{day:6,time:"15:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Young Adults (18-30)"],dataSource:"na",duration:60,facilitator:[1784],id:7523,language:"English",location:"Chicago, Illinois",program:"4-Point Recovery",schedule:{day:0,time:"16:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[1245,1276],id:7524,language:"English",location:"Richmond, Virginia",program:"4-Point Recovery",schedule:{day:0,time:"14:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Adults"],dataSource:"na",duration:90,facilitator:[1652],id:7528,language:"English",location:"Dallas, Texas",program:"4-Point Recovery",schedule:{day:5,time:"14:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults"],canceled:"2027-01-01T14:00:00Z",dataSource:"na",duration:90,facilitator:[1652],id:7528,language:"English",location:"Dallas, Texas",program:"4-Point Recovery",schedule:{day:5,time:"14:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[511],id:7531,language:"English",location:"Esko, Minnesota",program:"4-Point Recovery",schedule:{day:1,time:"23:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["LGBTQIA+"],dataSource:"na",duration:90,facilitator:[512],id:7533,language:"English",location:"Wilmington, North Carolina",program:"4-Point Recovery",schedule:{day:3,time:"00:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[239,513],id:7542,language:"English",location:"New Brunswick, New Jersey",program:"4-Point Recovery",schedule:{day:6,time:"23:00Z"},type:"Online",verification:"Facilitator-provided"},
@@ -614,7 +614,7 @@ const meetings = [
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[1985],id:9415,language:"English",location:"Albuquerque, New Mexico",program:"4-Point Recovery",schedule:{day:4,time:"01:00Z",week:[3]},type:"Hybrid",verification:"Facilitator-provided"},
   {audience:["Young Adults (18-30)"],dataSource:"na",duration:90,facilitator:[1990],id:9457,language:"English",location:"Meriden, Connecticut",program:"Family & Friends",schedule:{day:1,time:"23:30Z"},type:"Hybrid"},
   {audience:["Adults"],canceled:"2027-01-08T01:00:00Z",dataSource:"na",duration:120,facilitator:[1652],id:9458,language:"English",location:"Dickinson, Texas",program:"4-Point Recovery",schedule:{day:5,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
-  {audience:["Adults"],dataSource:"na",duration:120,facilitator:[1652],id:9459,language:"English",location:"Dickinson, Texas",program:"4-Point Recovery",schedule:{day:3,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
+  {audience:["Adults"],canceled:"2027-01-06T01:00:00Z",dataSource:"na",duration:120,facilitator:[1652],id:9459,language:"English",location:"Dickinson, Texas",program:"4-Point Recovery",schedule:{day:3,time:"01:00Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adult Family Members and Friends"],canceled:"2027-01-05T17:00:00Z",dataSource:"na",duration:90,facilitator:[1370,2184],id:9470,language:"English",location:"Bethlehem, Pennsylvania",program:"Family & Friends",schedule:{day:2,time:"17:00Z"},type:"Online"},
   {audience:["Adults"],dataSource:"na",duration:90,facilitator:[2014],id:9478,language:"English",location:"Monroe, Georgia",program:"4-Point Recovery",schedule:{day:1,time:"23:45Z"},type:"Online",verification:"Pathcheck"},
   {audience:["Adults"],dataSource:"na",duration:60,facilitator:[2033],id:9482,language:"English",location:"Ellijay, Georgia",program:"4-Point Recovery",schedule:{day:2,time:"15:00Z"},type:"Online",verification:"Pathcheck"},
@@ -1639,4 +1639,4 @@ const facilitators = {
   3470:["Rebecca"],
   3471:["Temple N."]
 };
-const cachedAt = "2027-01-01T05:17:01Z";
+const cachedAt = "2027-01-01T08:17:01Z";
